@@ -1,6 +1,6 @@
 ### Hi, I'm Mohit 👋
 
-Backend engineer with ~6 years of experience building high-throughput systems for **fintech and trading**: most recently on an FX trading platform, and before that 3.5+ years at KredX, an invoice-discounting platform.
+Backend engineer with ~6 years of experience building high-throughput systems for **fintech and trading**.
 
 - 🏗️ Kafka-based, event-driven microservices; Java and Spring Boot services that are fast and observable
 - 🤖 LLM integrations: an LLM extraction service on Claude using tool-calling to pull context from internal APIs
